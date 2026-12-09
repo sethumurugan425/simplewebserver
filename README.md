@@ -36,8 +36,52 @@ Start the server script and check for errors.
 Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 ## PROGRAM:
+~~~
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Device Specifications</title>
+</head>
+<body>
+    <h2 style="text-align: center;">DEVICE SPECIFICATIONS - 25016526</h2>
 
-
+    <table border="1" cellspacing="2" cellpadding="20">
+        <tr>
+            <th>S.No</th>
+            <th>Device specification</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Storage</td>
+            <td>954 GB</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Graphics card</td>
+            <td>128 GB</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Installed RAM</td>
+            <td>16 GB</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Processor</td>
+            <td>Intel(R) Core(TM) Ultra 5 125H</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Product ID</td>
+            <td>00342-42784-66091-AAOEM</td>
+        </tr>
+    </table>
+</body>
+</html>
+~~~
 ## OUTPUT:
 
 
