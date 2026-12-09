@@ -1,3 +1,4 @@
+
 # EX01 Developing a Simple Webserver
 ## Date:
 
@@ -83,6 +84,9 @@ Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 </html>
 ~~~
 ## OUTPUT:
+<img width="1293" height="551" alt="Screenshot 2026-12-09 182544" src="https://github.com/user-attachments/assets/5cff0b10-e120-46c3-96b4-8cece6216509" />
+<img width="1320" height="868" alt="Screenshot 2026-12-09 182617" src="https://github.com/user-attachments/assets/23e6f931-5907-42c0-b3bb-00a461704625" />
+<img width="1462" height="558" alt="Screenshot 2026-12-09 183026" src="https://github.com/user-attachments/assets/47654022-5e31-4696-832b-b28528fcffd0" />
 
 
 ## RESULT:
